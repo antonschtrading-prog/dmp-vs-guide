@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ffffff">
+<title>Хроники S126 — Один сервер. Одни правила?</title>
+<meta name="description" content="Позиция DMP по конфликту вокруг опорного пункта №10. Хронология, переписка, вопросы к решениям ZFRK.">
+<style>
+:root{color-scheme:light;--text:#202020;--muted:#666;--line:#deded9;--accent:#8b3529;--paper:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--text);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+header,main,footer{max-width:740px;margin:0 auto;padding:0 26px}
+header{padding-top:25px}
+.mast{border-bottom:1px solid #222;padding-bottom:12px;display:flex;justify-content:space-between;align-items:center;font-size:.86rem;gap:12px}
+.mast span:first-child{font-family:Georgia,"Times New Roman",serif;font-weight:bold;font-size:1.04rem;letter-spacing:-.02em}
+.mast span:last-child{color:var(--muted);font-size:.78rem}
+.hero{padding:30px 0 12px}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.035em;color:#202020}
+h1{font-size:clamp(2.4rem,6.6vw,4.1rem);line-height:1.07;margin:0 0 16px}
+h1 em{font-style:normal}
+.tag{color:var(--muted);font-size:.85rem;margin:0 0 13px}
+.lead{font-size:1.18rem;line-height:1.52;margin-bottom:17px;color:#333}
+.short{font-size:.9rem;color:var(--muted);margin:0}
+.section{padding:22px 0 10px}
+h2{font-size:clamp(1.47rem,3.8vw,1.94rem);line-height:1.22;margin:0 0 12px}
+p{margin:0 0 14px}
+strong{font-weight:680}
+.point{font-weight:700;color:var(--text);margin:15px 0}
+.math{margin:14px 0 17px;font-size:1rem}
+.evidence{display:flex;gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding:3px 0 12px;margin:13px 0 16px;scrollbar-width:thin}
+.shot{display:block;flex:0 0 176px;text-decoration:none;color:#343434;scroll-snap-align:start}
+.shot img{display:block;width:100%;height:258px;object-fit:contain;object-position:center;background:#282828}
+.shot-label{display:block;font-size:.83rem;line-height:1.35;margin-top:8px;color:#4b4b4b}
+.shot:hover .shot-label{text-decoration:underline;text-underline-offset:3px}
+.quote{border-left:2px solid #aaa;padding:4px 0 4px 17px;margin:17px 0;font-family:Georgia,"Times New Roman",serif;font-size:1.19rem;line-height:1.4}
+.quote cite{display:block;color:var(--muted);font:normal .8rem/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;margin-top:7px}
+.sequence{margin:19px 0 20px}
+.seq{display:grid;grid-template-columns:1fr 122px;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}
+.seq:first-child{border-top:1px solid var(--line)}
+.seq q{font-family:Georgia,"Times New Roman",serif;font-size:1.17rem;font-weight:600;line-height:1.4}
+.seqshot{display:block;color:var(--accent);font-size:.76rem;line-height:1.2;text-decoration:none}
+.seqshot img{width:122px;height:130px;object-fit:cover;object-position:center 25%;display:block;margin-bottom:6px;background:#282828}
+.note{font-size:.95rem;color:#484848}
+.finish{border-top:2px solid #262626;margin-top:26px;padding:24px 0 27px}
+.finish h2{font-size:clamp(1.7rem,5vw,2.4rem)}
+ul{padding-left:22px;margin:8px 0 20px}
+li{margin:7px 0}
+.callout{font-family:Georgia,"Times New Roman",serif;font-size:1.38rem;line-height:1.45;font-weight:bold;border-left:3px solid var(--accent);padding:3px 0 3px 15px;margin:22px 0;color:#272727}
+.share{border:1px solid #999;background:white;color:#222;font:inherit;border-radius:3px;cursor:pointer;padding:9px 14px}
+#feedback{font-size:.85rem;color:var(--muted)}
+footer{color:var(--muted);font-size:.82rem;padding-bottom:32px}
+footer p{border-top:1px solid var(--line);padding-top:13px}
+dialog{border:1px solid #555;background:#181818;color:white;width:min(96vw,780px);max-height:95dvh;padding:0;overflow:auto}
+dialog::backdrop{background:#000c}
+.dialoghead{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;background:#1a1a1a;padding:12px;font-size:.85rem;z-index:2}
+dialog img{width:100%;height:auto;display:block}
+button.close{background:#333;border:1px solid #555;color:white;font:inherit;padding:5px 12px;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:550px){header,main,footer{padding-left:18px;padding-right:18px}header{padding-top:18px}.hero{padding-top:24px}.mast span:last-child{font-size:.71rem}.section{padding:20px 0 5px}h1{font-size:2.55rem}.evidence{margin-right:-18px;padding-right:18px}.shot{flex-basis:160px}.shot img{height:236px}.seq{grid-template-columns:1fr 104px;gap:12px}.seqshot img{width:104px;height:122px}.seq q{font-size:1.07rem}.lead{font-size:1.11rem}}
+</style></head>
+<body><header><div class="mast"><span>Хроники S126</span><span>17–19 декабря 2026</span></div></header>
+<main>
+<section class="hero"><p class="tag">От альянса DMP · Z Route</p><h1>Один сервер. Одни правила?</h1>
+<p class="lead">Как спор за опорный пункт №10 превратился в конфликт между альянсами — и почему решения «Зефирок» касаются не только DMP.</p>
+<p class="short">Ниже — наша версия событий и переписка участников. Скриншоты можно открыть и увеличить.</p></section>
+<section class="section" id="history"><h2>Опорники были распределены заранее</h2>
+<p>По договорённости перед сезоном девять опорников предназначались топ-3. По позиции DMP, №10 входил в нашу долю. Mira подтвердила распределение в чате топ-15; представитель Wast подтвердил существование распределённой карты.</p>
+<p class="math"><strong>По три опорника:</strong> DMP, FOD и ZFRK.</p>
+<p class="point">Если изменился срок захвата, означает ли это, что согласованное распределение потеряло силу?</p>
+<div class="evidence two" data-shots="8412|Mira: опорники для топ-3;8409|Wast: распределение существовало"></div>
+</section>
+<section class="section"><h2>Утро 17 декабря. HuNT предупредили до захвата</h2>
+<p>Cranczu обратился к HuNT: объяснил распределение и попросил прекратить атаку на №10. Представитель HuNT ответил, что остановился и ждёт руководителя. Затем сообщил о повторной команде на штурм.</p>
+<div class="quote">«Я прошу прекратить бить наш опорник»<cite>[DMP] Cranczu</cite></div>
+<div class="quote">«я стопнул пока, в чате жду от Босса.»<cite>[HuNT] БОЖЭ</cite></div>
+<p>DoubleBoom позже сам подтвердил: сообщение «не трогайте» получено. Он объяснил решение захватить опорник тем, что счёл изменившийся срок обманом, и заявил о готовности вернуть его через два дня. <strong>Согласия DMP на временный захват в переписке нет.</strong></p>
+<div class="evidence" data-shots="545|Просьба прекратить атаку;547|Повторная команда и предупреждение;8419|DoubleBoom подтверждает получение предупреждения;8420|Аргумент о сроках;8421|DoubleBoom о решении захватить и вернуть"></div>
+</section>
+<section class="section"><h2>Действия Cranczu — отдельный вопрос</h2>
+<p>После предупреждений Cranczu вышел из DMP и атаковал игроков HuNT. HuNT в ответ сожгли его базу — DoubleBoom подтвердил это. DMP не утверждает, что самовольная атака автоматически разрешена. Однако разбирать её нужно <strong>отдельно от первоначального захвата и по общим правилам</strong>.</p>
+<p>Участники топ-15 из других альянсов предложили не усугублять конфликт. КурткаБейн (DDZ) счёл дальнейший нон грата чрезмерным; Wast призвал к согласованному разбирательству.</p>
+<div class="evidence" data-shots="8424|DoubleBoom подтверждает ответ;8401|Мнения DDZ и NXS;8410|Wast: против самосуда"></div>
+</section>
+<section class="section"><h2>От отрицания нарушения — к отказу вернуть опорник</h2>
+<p>Сопоставим три заявления Negocio в чате топ-15. Во всех трёх речь идёт об одном опорнике.</p>
+<div class="sequence"><div class="seq"><q>нет никакого нарушения</q><a class="open-shot seqshot" href="evidence/8393.webp"><img src="evidence/8393.webp" loading="lazy" alt="Реплика Negocio в чате топ-15">Читать скриншот</a></div>
+<div class="seq"><q>хант я тоже не до конца правы что не согласовали</q><a class="open-shot seqshot" href="evidence/8394.webp"><img src="evidence/8394.webp" loading="lazy" alt="Реплика Negocio в чате топ-15">Читать скриншот</a></div>
+<div class="seq"><q>тема закрыта - опорник больше вам не принадлежит</q><a class="open-shot seqshot" href="evidence/8392.webp"><img src="evidence/8392.webp" loading="lazy" alt="Реплика Negocio в чате топ-15">Читать скриншот</a></div></div>
+<p class="note">Аргумент ZFRK: карта отражала итог сезона, а NAP — обязательное правило. HuGa также указал, что маршруты менялись. DMP считает, что изменение маршрута или срока не даёт разрешения взять чужой объект без согласования.</p>
+<p class="point">Кто дал одному альянсу право отменять распределение и назначать дополнительное наказание другому? Было ли такое решение принято совместно?</p>
+</section>
+<section class="section"><h2>Что произошло с попытками договориться?</h2>
+<p>Mira, действующий президент сервера, заявила, что опорник не достанется HuNT, и предложила Negocio поговорить. Он ответил: «не о чем» и предупредил, что её вмешательство будет расценено как действие против собственных законов. После дальнейшего спора Mira покинула чат топ-15.</p>
+<div class="evidence" data-shots="8394|Mira: опорник не достанется HuNT;8395|Отказ от разговора с президентом;8417|Mira покидает чат"></div>
+<p>Вечером 17 декабря Cranczu отдельно предложил DoubleBoom спокойно обсудить отношения альянсов и исключить намеренные атаки. DoubleBoom ответил подтверждающим жестом. На следующий день он вновь обвинил DMP; причины этой реплики в данном кадре не указаны.</p>
+<div class="evidence" data-shots="539|Предложение переговоров;540|Извинения за возможные ошибки;541|Гарантия Cranczu и ответ DoubleBoom"></div>
+<div class="note"><strong>Последующее развитие — по сообщению DMP:</strong> вечером HuNT и ZFRK атаковали DMP одновременно при низком онлайне, FOD пришёл на помощь. Боевых отчётов этого эпизода в представленных материалах пока нет.</div>
+</section>
+<section class="finish"><h2>Сегодня DMP. А завтра?</h2>
+<p>Мы призываем все альянсы, независимо от рейтинга, оценить происходящее и поддержать принцип совместного управления сервером и уважения к действующему президенту Mira.</p>
+<ul><li>Соблюдать заранее согласованные распределения либо менять их по общему решению.</li><li>Разбирать действия каждой стороны по единым правилам, а не по принадлежности к альянсу.</li><li>Не подменять решения топ-15 и президента односторонними заявлениями.</li></ul>
+<div class="callout">Сила альянса не даёт ему права единолично решать, кому принадлежат опорники и какие правила действуют для остальных.</div>
+<p>Не нужно выбирать сторону вслепую. Посмотрите переписку и решите, такой ли порядок вы хотите видеть на нашем сервере.</p><button class="share" type="button" id="share">Поделиться материалом</button><span id="feedback" aria-live="polite"></span></section>
+</main><footer><p>Материал подготовлен от лица DMP. Это изложение позиции стороны конфликта, а не независимое решение совета. Скриншоты — предоставленные фрагменты игрового чата; области аватаров скрыты, текст сохранён. Полная исходная карта и полный регламент NAP не представлены. При появлении дополнительных документов материал можно уточнить.</p></footer>
+<dialog id="viewer"><div class="dialoghead"><span id="caption">Фрагмент переписки</span><button class="close" type="button">Закрыть</button></div><img id="large" alt="Скриншот переписки"></dialog>
+<script>
+document.querySelectorAll('[data-shots]').forEach(el=>{el.dataset.shots.split(';').forEach(item=>{const [id,label]=item.split('|');const a=document.createElement('a');a.className='shot open-shot';a.href='evidence/'+id+'.webp';const img=document.createElement('img');img.src=a.href;img.alt=label;img.loading='lazy';const caption=document.createElement('span');caption.className='shot-label';caption.textContent=label;a.append(img,caption);el.append(a)})});
+const dialog=document.querySelector('#viewer');document.addEventListener('click',e=>{const link=e.target.closest('.open-shot');if(!link)return;if(!dialog.showModal)return;e.preventDefault();document.querySelector('#large').src=link.href;document.querySelector('#caption').textContent=link.querySelector('img')?.alt||'Фрагмент переписки';dialog.showModal();dialog.scrollTop=0;});document.querySelector('.close').onclick=()=>dialog.close();dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});document.querySelector('#share').onclick=async()=>{try{if(navigator.share){await navigator.share({title:document.title,url:location.href});return}await navigator.clipboard.writeText(location.href);document.querySelector('#feedback').textContent=' Ссылка скопирована.'}catch(e){if(e.name!=='AbortError')document.querySelector('#feedback').textContent=' Скопируйте адрес из строки браузера.'}};
+</script></body></html>
